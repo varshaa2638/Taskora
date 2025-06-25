@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Get Things Done</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Get Things Done</h1>
+            <button id="darkModeToggle" type="button">🌙</button>
+        </div>
+
+        <div class="input-section">
+            <label for="taskInput">Task:</label>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+
+            <label for="dueDate">Due Date:</label>
+            <input type="date" id="dueDate">
+
+            <button type="button" onclick="addTask()">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+</body>
+
+</html>
