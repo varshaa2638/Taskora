@@ -2,13 +2,13 @@
 
  A lightweight task management system designed to streamline daily productivity. Features include task creation, due dates, dark mode toggle, and persistent storage using SQLite, all served through a Python Flask backend and a clean web interface.
 
----
 
-## 📸 Screenshot
+
+##  Screenshot
 
 ![Taskora App Screenshot](assets/Taskora.png)  
 
----
+
 
 ## Features
 
@@ -17,7 +17,6 @@
 - Toggle light/dark mode
 -  Data stored using Flask + SQLite backend
 
----
 
 ## Tech Stack
 
